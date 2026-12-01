@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Programacion Aplicada II</title>
+    <link rel="stylesheet" href="D:\Programacion aplicada 2\semana03\bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <header class="bg-dark text-white pt-4 pb-4">
+        <div class="container">
+            <h1 class="display-5">Taller de desarollo web</h1>
+            <p class="lead">
+                Aprender a maquetar sitios web con html, css y javascript
+            </p>
+            <smal style="font-size: 15px;" class="text-warning">Perido regular 2026</small>
+        </div>
+    </header>
+    <main class="container mt-4">
+        <h2>Módulos</h2>
+        <section class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card">
+                    <div class="card-body">
+                        <span class="badge text-bg-primary ">Semana 1</span>
+                        <h5 class="card-title mt-2">html</h5>
+                        <P class="card-text">
+                            Etiquetas semnticas, main, header
+                        </P>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card">
+                    <div class="card-body">
+                        <span class="badge text-bg-secondary">Semana 1</span>
+                        <h5 class="card-title mt-2">CSS3</h5>
+                        <P class="card-text">
+                            diseños responsivos
+                        </P>
+                    </div>
+                </article>
+
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card">
+                    <div class="card-body">
+                        <span class="badge text-bg-warning">Semana 1</span>
+                        <h5 class="card-title mt-2">javascript</h5>
+                        <P class="card-text">
+                            Manejo del DOM
+                        </P>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="mt-5">
+            <h2>Horarios y disponibilidad</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table table-striped mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Grupos</th>
+                            <th scope="col">Días</th>
+                            <th scope="col">Horario</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Grupo 1</th>
+                            <td>Lunes</td>
+                            <td>08:00 - 10:00</td>
+                            <td><span class="badge text-bg-success">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo 2</th>
+                            <td>Miercoles</td>
+                            <td>08:00 - 10:00</td>
+                            <td><span class="badge text-bg-warning">hiatus</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo 3</th>
+                            <td>Viernes</td>
+                            <td>08:00 - 10:00</td>
+                            <td><span class="badge text-bg-danger">Ocupado </span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section>
+            <button type="button" class="btn btn-primary mt-4" data-bs-toggle="modal"
+                data-bs-target="#modalRegistro">Inscribirme al curso</button>
+        </section>
+    </main>
+    <footer class=" bg-dark text-white">
+        <div class="container py-4"></div>
+        <p>
+            programa web 
+        </p>
+        <smal class="text-warning">copyrigth 2026</small>
+    </footer>
+    <!-- Modal -->
+    <div class="modal fade" id="modalRegistro" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">holaaa</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por mostrar interes en el curso
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Correcto -->
+<script src="bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script></body>
+
+</html>

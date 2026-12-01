@@ -1,0 +1,78 @@
+*{
+    font-family: 'Lucida Sans',;
+}        
+        
+.titulo{
+    color: blue;
+}
+
+a{
+    cursor: hand;
+}
+
+h1,h2,h3{
+    text-decoration: underline;
+}
+
+main h2{
+    color: cadetblue;
+}
+
+#cabecera{
+    background-color: darkgray;
+}
+section>p{
+    font-weight: bold;
+}
+
+h2+p{
+    color: aqua;
+    font-size: 20px;
+}
+
+input[checked]{
+    border : 2px solid #FF00FF;
+}
+
+input[name="dni"]{
+    background-color: blueviolet;
+}
+h2:hover{
+    color: blue;
+}
+h3{
+    font-style:italic;
+}
+
+footer{
+    border-radius: 10px;
+
+    border: solid 5px blue;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+footer{
+    margin: 10px;
+    padding: 50px;
+}
+ul{
+    list-style-type: none;
+}
+
+footer{
+    width: calc(100%-10px);
+    min-width: 100px;
+    max-width: 600 px;
+}
+
+body{
+    overflow: hidden;
+}
+
+nav{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
