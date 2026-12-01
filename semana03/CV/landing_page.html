@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carlos Méndez | Portafolio Personal</title>
+    <!-- Misma ruta de Bootstrap de tu clase -->
+<link rel="stylesheet" href="../bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <!-- Estilos sencillos con pseudoclases -->
+    <style>
+        .navbar-nav .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffc107 !important;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 2px;
+            left: 0;
+            background-color: #ffc107;
+            transition: width 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .tarjeta-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .tarjeta-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+        }
+
+        .hero-gradiente {
+            background: linear-gradient(135deg, #0d1b2a 0%, #1b3b6f 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">Carlos Méndez</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#conocimientos">Conocimientos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#formacion">Resumen Académico</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado con degradado azul oscuro -->
+    <header class="hero-gradiente text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-8 text-center text-md-start">
+                    <span class="badge text-bg-warning mb-2 px-3 py-2">Estudiante de 5° Ciclo • UNC</span>
+                    <h1 class="display-5 fw-bold">Hola, soy Carlos Méndez</h1>
+                    <p class="lead text-light mb-0">
+                        Estudiante de Ingeniería de Sistemas en la Universidad Nacional de Cajamarca (UNC), 
+                        enfocado en el desarrollo de software, bases de datos y diseño web.
+                    </p>
+                </div>
+                <div class="col-12 col-md-4 text-center text-md-end mt-4 mt-md-0">
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400" 
+                         alt="Foto de Carlos Méndez" 
+                         class="rounded-circle border border-4 border-warning shadow" 
+                         width="155" height="155">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal dentro de un container -->
+    <main class="container my-5">
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" class="mb-5">
+            <div class="card border-0 shadow-sm border-start border-5 border-primary">
+                <div class="card-body p-4 bg-white rounded-end">
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="badge text-bg-primary me-2">Perfil</span>
+                        <h2 class="h4 mb-0 text-primary fw-bold">Sobre mí</h2>
+                    </div>
+                    <p class="mb-3">
+                        Actualmente me encuentro cursando el <strong>quinto ciclo de Ingeniería de Sistemas en la UNC</strong>. 
+                        Me apasiona entender cómo funcionan los sistemas por dentro y construir soluciones útiles mediante el código.
+                    </p>
+                    <p class="mb-3">
+                        Durante mi carrera he trabajado con programación orientada a objetos en <strong>Java</strong> y <strong>C#</strong>, 
+                        además de diseñar y gestionar información tras haber llevado <strong>Base de Datos I y II</strong>. 
+                        Hoy en día estoy dando mis primeros pasos en el mundo web aprendiendo <strong>HTML y Bootstrap</strong>.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge rounded-pill text-bg-primary">Desarrollo de Software</span>
+                        <span class="badge rounded-pill text-bg-success">Bases de Datos Relacionales</span>
+                        <span class="badge rounded-pill text-bg-info text-dark">Diseño Web Responsivo</span>
+                        <span class="badge rounded-pill text-bg-warning text-dark">Aprendizaje Continuo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Conocimientos y Habilidades -->
+        <section id="conocimientos" class="mb-5">
+            <h2 class="h4 fw-bold mb-3 text-dark">Mis Conocimientos Técnicos</h2>
+            <div class="row g-4">
+                
+                <!-- Tarjeta 1: Java y C# -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm border-0 tarjeta-hover">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" 
+                             class="card-img-top" 
+                             alt="Código en Java y C#">
+                        <div class="card-body border-top border-4 border-primary">
+                            <span class="badge text-bg-primary">Lenguajes</span>
+                            <h5 class="card-title mt-2 fw-bold">Java y C#</h5>
+                            <p class="card-text text-muted">
+                                Desarrollo de aplicaciones de escritorio, lógica de programación y Programación Orientada a Objetos (POO).
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Tarjeta 2: Base de Datos -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm border-0 tarjeta-hover">
+                        <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600" 
+                             class="card-img-top" 
+                             alt="Bases de Datos">
+                        <div class="card-body border-top border-4 border-success">
+                            <span class="badge text-bg-success">Datos</span>
+                            <h5 class="card-title mt-2 fw-bold">Base de Datos I y II</h5>
+                            <p class="card-text text-muted">
+                                Modelado entidad-relación, normalización, consultas SQL y administración de bases de datos relacionales.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Tarjeta 3: HTML y Bootstrap -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100 shadow-sm border-0 tarjeta-hover">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" 
+                             class="card-img-top" 
+                             alt="Desarrollo Web con HTML">
+                        <div class="card-body border-top border-4 border-warning">
+                            <span class="badge text-bg-warning">En aprendizaje</span>
+                            <h5 class="card-title mt-2 fw-bold">HTML5 y Bootstrap</h5>
+                            <p class="card-text text-muted">
+                                Maquetación de páginas web semánticas y creación de interfaces responsivas adaptables a cualquier dispositivo.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sección Resumen Académico -->
+        <section id="formacion" class="mb-5">
+            <h2 class="h4 fw-bold mb-3 text-dark">Resumen Académico</h2>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-12 col-lg-8">
+                    <div class="border rounded-3 overflow-auto bg-white shadow-sm h-100">
+                        <table class="table table-hover mb-0">
+                            <thead class="table-primary">
+                                <tr>
+                                    <th scope="col" class="w-25">Categoría</th>
+                                    <th scope="col">Información Académica</th>
+                                    <th scope="col" class="text-end">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Universidad</th>
+                                    <td>Universidad Nacional de Cajamarca (UNC)</td>
+                                    <td class="text-end"><span class="badge text-bg-primary">Activo</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Carrera</th>
+                                    <td>Ingeniería de Sistemas (5° Ciclo)</td>
+                                    <td class="text-end"><span class="badge text-bg-info text-dark">En curso</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Base de Datos</th>
+                                    <td>Base de Datos I y Base de Datos II</td>
+                                    <td class="text-end"><span class="badge text-bg-success">Aprobado</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Programación</th>
+                                    <td>Java y C# (Programación Orientada a Objetos)</td>
+                                    <td class="text-end"><span class="badge text-bg-success">Dominio medio</span></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Desarrollo Web</th>
+                                    <td>HTML5 y Bootstrap 5</td>
+                                    <td class="text-end"><span class="badge text-bg-warning">Aprendiendo</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="card border-0 shadow-sm bg-primary text-white h-100">
+                        <div class="card-body d-flex flex-column justify-content-center p-4">
+                            <h5 class="card-title fw-bold text-warning">Meta Actual</h5>
+                            <p class="card-text">
+                                Integrar mis conocimientos de <strong>Java, C# y Bases de Datos</strong> con el desarrollo 
+                                web moderno para crear aplicaciones completas y funcionales.
+                            </p>
+                            <small class="text-light">Período Académico 2026</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario de contacto al final -->
+        <section id="contacto" class="mb-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-header bg-dark text-white py-3">
+                            <h2 class="h5 mb-0 text-warning">Contáctame</h2>
+                        </div>
+                        <div class="card-body p-4 bg-white">
+                            <p class="text-muted mb-4">
+                                Si deseas comunicarte conmigo por algún proyecto académico o consulta, completa el siguiente formulario:
+                            </p>
+
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="nombre" class="form-label fw-semibold">Tu Nombre</label>
+                                        <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez">
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="correo" class="form-label fw-semibold">Tu Correo Electrónico</label>
+                                        <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                                        <textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje aquí..."></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <!-- Botón que abre el Modal igual que en el ejemplo de tu clase -->
+                                        <button type="button" class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#modalGracias">
+                                            Enviar formulario
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">Carlos Méndez — Ingeniería de Sistemas (UNC)</p>
+            <small class="text-warning">Copyright 2026</small>
+        </div>
+    </footer>
+
+    <!-- Modal de agradecimiento igual al de tu clase -->
+    <div class="modal fade" id="modalGracias" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">¡Muchas gracias!</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por enviar el formulario. Me pondré en contacto contigo pronto.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Misma ruta JS de Bootstrap de tu clase -->
+<!-- Cambia esta línea al final de tu código antes de </body> -->
+<script src="../bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</html>
