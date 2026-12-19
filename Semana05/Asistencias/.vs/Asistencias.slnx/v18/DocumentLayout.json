@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programacion aplicada 2\\Semana05\\Asistencias\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5658AF9E-C73F-164D-7A97-06EBBB2091AA}|Asistencias\\Asistencias.csproj|d:\\programacion aplicada 2\\semana05\\asistencias\\asistencias\\pages\\asistencias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5658AF9E-C73F-164D-7A97-06EBBB2091AA}|Asistencias\\Asistencias.csproj|solutionrelative:asistencias\\pages\\asistencias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5658AF9E-C73F-164D-7A97-06EBBB2091AA}|Asistencias\\Asistencias.csproj|d:\\programacion aplicada 2\\semana05\\asistencias\\asistencias\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5658AF9E-C73F-164D-7A97-06EBBB2091AA}|Asistencias\\Asistencias.csproj|solutionrelative:asistencias\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Asistencias.cshtml",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Asistencias\\Asistencias\\Pages\\Asistencias.cshtml",
+              "RelativeDocumentMoniker": "Asistencias\\Pages\\Asistencias.cshtml",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Asistencias\\Asistencias\\Pages\\Asistencias.cshtml",
+              "RelativeToolTip": "Asistencias\\Pages\\Asistencias.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T13:52:36.421Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Asistencias\\Asistencias\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Asistencias\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Asistencias\\Asistencias\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Asistencias\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T15:53:08.91Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 56,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
