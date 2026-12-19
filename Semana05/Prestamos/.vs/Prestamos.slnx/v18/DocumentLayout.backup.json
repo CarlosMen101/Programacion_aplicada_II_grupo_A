@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|d:\\programacion aplicada 2\\semana05\\prestamos\\prestamos\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|solutionrelative:prestamos\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|d:\\programacion aplicada 2\\semana05\\prestamos\\prestamos\\pages\\cuotadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|solutionrelative:prestamos\\pages\\cuotadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|d:\\programacion aplicada 2\\semana05\\prestamos\\prestamos\\pages\\cronograma.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|solutionrelative:prestamos\\pages\\cronograma.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|d:\\programacion aplicada 2\\semana05\\prestamos\\prestamos\\pages\\cronograma.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8AD49F5B-83A9-4F65-871E-D00E24981015}|Prestamos\\Prestamos.csproj|solutionrelative:prestamos\\pages\\cronograma.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Prestamos\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Prestamos\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T14:27:11.088Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cronograma.cshtml.cs",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Cronograma.cshtml.cs",
+              "RelativeDocumentMoniker": "Prestamos\\Pages\\Cronograma.cshtml.cs",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Cronograma.cshtml.cs",
+              "RelativeToolTip": "Prestamos\\Pages\\Cronograma.cshtml.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAqwHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T14:26:28.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cronograma.cshtml",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Cronograma.cshtml",
+              "RelativeDocumentMoniker": "Prestamos\\Pages\\Cronograma.cshtml",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\Cronograma.cshtml",
+              "RelativeToolTip": "Prestamos\\Pages\\Cronograma.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T14:23:43.851Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CuotaDetalle.cs",
+              "DocumentMoniker": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\CuotaDetalle.cs",
+              "RelativeDocumentMoniker": "Prestamos\\Pages\\CuotaDetalle.cs",
+              "ToolTip": "D:\\Programacion aplicada 2\\Semana05\\Prestamos\\Prestamos\\Pages\\CuotaDetalle.cs",
+              "RelativeToolTip": "Prestamos\\Pages\\CuotaDetalle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T14:20:43.406Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 56,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

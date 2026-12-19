@@ -1,0 +1,153 @@
+﻿@page
+@model Prestamos.Pages.CronogramaModel
+@{
+    ViewData["Title"] = "Cálculo de Préstamos";
+    decimal totalCapital = CronogramaModel.PlanPagos.Sum(r => r.CapitalAmortizado);
+    decimal totalIntereses = CronogramaModel.PlanPagos.Sum(r => r.InteresPeriodo);
+    decimal totalPagar = CronogramaModel.PlanPagos.Sum(r => r.PagoMensual);
+}
+
+<style>
+    .campo-boceto {
+        background-color: #f1f6fc;
+        border: 1px solid #9ab4d6;
+    }
+
+    .tabla-cronograma thead th {
+        background-color: #7eb546;
+        color: #ffffff;
+        border-color: #6ea13a;
+        vertical-align: middle;
+        white-space: nowrap;
+    }
+
+    .tabla-cronograma tbody tr:nth-child(odd) td,
+    .tabla-cronograma tbody tr:nth-child(odd) th {
+        background-color: #eef5e6;
+    }
+
+    .tabla-cronograma tbody tr:nth-child(even) td,
+    .tabla-cronograma tbody tr:nth-child(even) th {
+        background-color: #ffffff;
+    }
+
+    .tabla-cronograma td,
+    .tabla-cronograma th {
+        border-color: #b7d29a;
+    }
+
+    .tabla-cronograma tfoot td,
+    .tabla-cronograma tfoot th {
+        background-color: #dfeccf;
+        border-color: #9bbf76;
+    }
+</style>
+
+<div class="container py-2">
+    <form method="post" class="mb-4">
+        <div class="row g-3">
+            <div class="col-12 col-md-8">
+                <label asp-for="NombreTitular" class="form-label fw-semibold">Cliente</label>
+                <input asp-for="NombreTitular" type="text" class="form-control campo-boceto" placeholder="Ej. Ana Torres" />
+                <span asp-validation-for="NombreTitular" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-1">
+            <div class="col-12 col-md-4">
+                <label asp-for="CapitalSolicitado" class="form-label fw-semibold">Monto Préstamo</label>
+                <input asp-for="CapitalSolicitado" type="number" step="0.01" class="form-control campo-boceto" placeholder="Ej. 10000.00" />
+                <span asp-validation-for="CapitalSolicitado" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-1">
+            <div class="col-12 col-md-4">
+                <label asp-for="PorcentajeTasa" class="form-label fw-semibold">Tasa Interés (% mensual)</label>
+                <input asp-for="PorcentajeTasa" type="number" step="0.01" class="form-control campo-boceto" placeholder="Ej. 2.5" />
+                <span asp-validation-for="PorcentajeTasa" class="text-danger small"></span>
+            </div>
+            <div class="col-12 col-md-4">
+                <label asp-for="CantidadMeses" class="form-label fw-semibold">Número Cuotas</label>
+                <input asp-for="CantidadMeses" type="number" step="1" class="form-control campo-boceto" placeholder="Ej. 12" />
+                <span asp-validation-for="CantidadMeses" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12 col-md-8 text-center">
+                <button type="submit" class="btn btn-primary px-5 py-2 fw-semibold">Calcular Cronograma</button>
+            </div>
+        </div>
+    </form>
+
+    @if (CronogramaModel.PlanPagos.Any())
+    {
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-2 gap-2">
+            <div>
+                <strong>Cliente:</strong> @CronogramaModel.TitularMostrado
+                <span class="mx-2 text-muted">|</span>
+                <strong>Monto:</strong> @CronogramaModel.MontoMostrado.ToString("N2")
+                <span class="mx-2 text-muted">|</span>
+                <strong>Tasa:</strong> @CronogramaModel.TasaMostrada.ToString("N2")% mensual
+            </div>
+            <span class="badge text-bg-success">@CronogramaModel.PlazoMostrado cuotas</span>
+        </div>
+    }
+
+    <div class="table-responsive shadow-sm rounded-2">
+        <table class="table table-bordered text-center align-middle mb-0 tabla-cronograma">
+            <thead>
+                <tr>
+                    <th scope="col">Cuota</th>
+                    <th scope="col">Capital Pagado</th>
+                    <th scope="col">Interés</th>
+                    <th scope="col">Total Cuota</th>
+                    <th scope="col">Capital Pendiente</th>
+                    <th scope="col">Fecha</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!CronogramaModel.PlanPagos.Any())
+                {
+                    <tr>
+                        <td colspan="6" class="text-muted py-4">
+                            Ingrese los datos del préstamo y presione <strong>Calcular Cronograma</strong>.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var registro in CronogramaModel.PlanPagos)
+                    {
+                        <tr>
+                            <th scope="row">@registro.NumeroPeriodo</th>
+                            <td class="text-end">@registro.CapitalAmortizado.ToString("N2")</td>
+                            <td class="text-end">@registro.InteresPeriodo.ToString("N2")</td>
+                            <td class="text-end fw-semibold">@registro.PagoMensual.ToString("N2")</td>
+                            <td class="text-end">@registro.SaldoRestante.ToString("N2")</td>
+                            <td>@registro.FechaVencimiento.ToString("dd/MM/yyyy")</td>
+                        </tr>
+                    }
+                }
+            </tbody>
+            @if (CronogramaModel.PlanPagos.Any())
+            {
+                <tfoot>
+                    <tr class="fw-bold">
+                        <th scope="row">Total</th>
+                        <td class="text-end">@totalCapital.ToString("N2")</td>
+                        <td class="text-end">@totalIntereses.ToString("N2")</td>
+                        <td class="text-end">@totalPagar.ToString("N2")</td>
+                        <td class="text-end">0.00</td>
+                        <td>-</td>
+                    </tr>
+                </tfoot>
+            }
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
